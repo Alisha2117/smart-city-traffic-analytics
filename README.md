@@ -1,5 +1,9 @@
 # Smart City Traffic Analytics
 
+## Explore the data
+
+Download [report.html](report.html) and open it in a browser. Choose a year to compare hourly traffic. We count each timestamp once because several weather descriptions can refer to the same measurement. The 48,187 records represent 40,575 distinct timestamps. Run `.read traffic.sql` in DuckDB from the repository root to check for conflicting measurements and compute hourly means and 95th percentiles.
+
 ## Project Overview
 
 Smart City Traffic Analytics is an end-to-end data analytics project that analyzes traffic congestion patterns using Python, SQL, and Power BI. The project focuses on identifying peak traffic hours, weather impacts, monthly trends, and traffic distribution to support smarter urban traffic management.
